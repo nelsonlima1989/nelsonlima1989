@@ -1,202 +1,163 @@
-## Nelson Lima Costa Júnior
+<div align="center">
 
-## Desenvolvedor Full Stack | C#/.NET • Node.js • TypeScript • React • SQL
+<img src="./assets/banner.svg" width="100%" alt="Nelson Lima — Backend, Full Stack, AI and Automation" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-nelsonlima1989-181717?style=for-the-badge&logo=github)](https://github.com/nelsonlima1989)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nelson%20Lima%20Costa%20Júnior-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nelsonlima1989/)
-[![E-mail](https://img.shields.io/badge/Email-nelson.lima1989%40hotmail.com-red?style=for-the-badge&logo=gmail)](mailto:nelson.lima1989@hotmail.com)
+<a href="https://github.com/nelsonlima1989"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-087E8B?style=for-the-badge" alt="Open to work" />
+<img src="https://img.shields.io/badge/RIO_DE_JANEIRO-BRAZIL-161B22?style=for-the-badge" alt="Rio de Janeiro, Brazil" />
 
----
+[About](#01--about-me) · [Stack](#02--technology-stack) · [Projects](#03--featured-projects) · [Engineering](#04--software-engineering) · [AI](#05--ai--automation)
 
-# 🚀 Projeto em Destaque
-
-## 🎮 Guild Hunters Bot Discord
-
-Bot desenvolvido em **TypeScript, Node.js, Discord.js e PostgreSQL**, criado para auxiliar guilds de MMORPGs na organização de eventos e no acompanhamento da participação dos membros.
-
-### Principais funcionalidades
-
-- ⏰ Painel automático com próximos bosses;
-- 📅 Contagem regressiva em tempo real;
-- ✅ Sistema de confirmação de presença;
-- 🏆 Ranking de participação dos jogadores;
-- 📜 Histórico completo das participações;
-- 📊 Relatórios diários, semanais e mensais;
-- 💾 Persistência dos dados em PostgreSQL;
-- 🔄 Atualização automática dos painéis no Discord;
-- ⚙️ Arquitetura modular utilizando TypeScript.
-
-### Infraestrutura e Deploy
-
-- 🐳 Containerização da aplicação utilizando Docker;
-- 📦 Orquestração dos serviços com Docker Compose;
-- ☁️ Hospedagem em VPS da Oracle Cloud Infrastructure (OCI);
-- 🗄️ Banco de dados PostgreSQL;
-- 🚀 Ambiente preparado para execução contínua (24/7).
-
-### Stack utilizada
-
-#### Backend
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
-
-#### Banco de Dados
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-#### DevOps & Infraestrutura
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-🔗 **Repositório**
-
-### 👉 https://github.com/nelsonlima1989/Guild-Hunters-Bot-discord
+</div>
 
 ---
 
-# 📌 Sobre mim
+## 01 / About me
 
-💻 Profissional com mais de **10 anos de experiência em tecnologia**, com sólida experiência em infraestrutura, redes e suporte técnico.
+I'm a software developer with over one year of software development experience, including a full-stack internship, and more than 10 years of experience in IT, infrastructure, networking and telecommunications.
 
-🚀 Atualmente atuo como **Desenvolvedor Full Stack na Level33**, desenvolvendo aplicações web, APIs e integrações utilizando tecnologias modernas.
+I'm currently pursuing a degree in Systems Analysis and Development. My focus is on backend and full-stack development, REST APIs, software architecture, automated testing and AI-assisted software engineering.
 
-🎯 Tenho foco em:
+- Building and maintaining web applications and system integrations.
+- Applying Clean Code, SOLID and layered architecture.
+- Exploring AI agents, Model Context Protocol (MCP) and Spec-Driven Development (SDD).
+- Open to junior software development and internship opportunities.
 
-- Desenvolvimento Back-end com C#/.NET;
-- Desenvolvimento Full Stack com Node.js e React;
-- APIs REST;
-- SQL Server e PostgreSQL;
-- Arquitetura de software;
-- Boas práticas e código limpo.
+## 02 / Technology stack
 
-📚 Cursando **Análise e Desenvolvimento de Sistemas** e aprofundando conhecimentos em **Clean Architecture, Microsserviços, Docker e Cloud Computing**.
+### Backend
 
----
+<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,nodejs,nestjs,express&amp;perline=8" height="48" alt="Java, Spring, C#, .NET, Node.js, NestJS, Express" />
+<img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&amp;logo=apachegroovy&amp;logoColor=white" alt="Apache Groovy" />
 
-# 🚀 Outros Projetos
+Java · Groovy · Spring · Grails · C# · .NET · Node.js · NestJS · Express
 
-| Projeto | Stack | Descrição |
-|-----------|-------|-----------|
-| [**dnc-arq-nelson**](https://github.com/nelsonlima1989/dnc-arq-nelson) | React • Vite | Aplicação frontend moderna desenvolvida com React e Vite. |
-| [**desafiotecnicosync360**](https://github.com/nelsonlima1989/desafiotecnicosync360) | Node.js • Express • Bootstrap | Aplicação Full Stack desenvolvida como desafio técnico. |
-| [**RID219920_desafio03**](https://github.com/nelsonlima1989/RID219920_desafio03) | HTML • CSS • JavaScript | Projeto prático do curso DNC. |
-| [**todo-list-javascript**](https://github.com/nelsonlima1989/todo-list-javascript) | JavaScript | Aplicação para prática de DOM e lógica. |
+### Frontend
 
----
+![Frontend](https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css,tailwind&perline=8)
 
-# 🛠 Tecnologias e Ferramentas
+JavaScript · TypeScript · React · Next.js · Angular (learning) · HTML · CSS · Tailwind CSS
 
-## Linguagens & Runtime
+### Databases & Tools
 
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![DotNet](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" width="48" alt="Microsoft SQL Server" /> <img src="https://skillicons.dev/icons?i=sqlite,prisma,git,github,linux,postman,idea,vscode&perline=8" height="48" alt="Databases and tools" />
 
-## Front-end
+PostgreSQL · Microsoft SQL Server · SQLite · Prisma · TypeORM · Entity Framework Core · Git · GitHub · Linux · Postman
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+## 03 / Featured projects
 
-## Back-end & Banco de Dados
+### `01` · [Linketinder Project](https://github.com/nelsonlima1989/Linketinder-Project)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![BACKEND](https://img.shields.io/badge/BACKEND-0E7490?style=flat-square)
 
-## DevOps & Cloud
+Recruitment platform connecting candidates and companies, with REST endpoints, persistence, layered architecture and automated tests.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+**Technical highlights:** Groovy · PostgreSQL · Spock · JaCoCo · SDD
 
-## Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+[Explore repository →](https://github.com/nelsonlima1989/Linketinder-Project)
 
 ---
 
-# 💼 Experiência Profissional
+### `02` · [Agente MCP Livros](https://github.com/nelsonlima1989/agente-mcp-livros)
 
-## Desenvolvedor Full Stack | Level33
-📅 Setembro/2025 – Atual
+![AI & AUTOMATION](https://img.shields.io/badge/AI_%26_AUTOMATION-0E7490?style=flat-square)
 
-- Desenvolvimento e manutenção de aplicações Full Stack;
-- Implementação e consumo de APIs REST;
-- Desenvolvimento utilizando C#, .NET, Node.js e TypeScript;
-- Integração com SQL Server e PostgreSQL;
-- Desenvolvimento de interfaces utilizando React;
-- Correção de bugs e implementação de melhorias;
-- Versionamento com Git e GitHub.
+AI-assisted automation of book catalog searches and structured information collection using MCP and reusable Skills.
+
+**Technical highlights:** MCP · Playwright · Browser automation
+
+[Explore repository →](https://github.com/nelsonlima1989/agente-mcp-livros)
 
 ---
 
-## Telexperts Telecomunicações S.A.
-📅 Junho/2015 – Outubro/2024
+### `03` · [ToDo List Java](https://github.com/nelsonlima1989/todo-list-java)
 
-Atuação em infraestrutura e telecomunicações, passando pelos cargos de Assistente de Redes até Analista de Ativação Pleno, com experiência em:
+![SOFTWARE ENGINEERING](https://img.shields.io/badge/SOFTWARE_ENGINEERING-0E7490?style=flat-square)
 
-- Redes e infraestrutura;
-- Provisionamento de serviços;
-- VoIP, SIP e E1;
-- Suporte técnico;
-- Troubleshooting e análise de incidentes.
+Task management application exploring recurring-task business rules, acceptance criteria and automated tests.
 
----
+**Technical highlights:** Java · JavaScript · Vitest · SDD
 
-# 🎓 Formação
-
-🎓 **Análise e Desenvolvimento de Sistemas** — Universidade Estácio de Sá *(Cursando)*
-
-🚀 **Formação Full Stack** — Escola DNC *(Em andamento)*
+[Explore repository →](https://github.com/nelsonlima1989/todo-list-java)
 
 ---
 
-# 🌍 Idiomas
+### `04` · [Guild Hunters Bot](https://github.com/nelsonlima1989/Guild-Hunters-Bot-discord)
 
-- 🇺🇸 Inglês — Intermediário
-- 🇪🇸 Espanhol — Básico
+![AUTOMATION](https://img.shields.io/badge/AUTOMATION-0E7490?style=flat-square)
 
----
+Discord bot project focused on integrations and automation.
 
-# 📚 Atualmente estudando
+**Technical highlights:** Discord · Bots · Integrations
 
-- ASP.NET Core
-- Entity Framework Core
-- SQL Server
-- PostgreSQL
-- Clean Architecture
-- Microsserviços
-- Docker
-- Cloud Computing
+[Explore repository →](https://github.com/nelsonlima1989/Guild-Hunters-Bot-discord)
 
 ---
 
-# 📫 Contato
+### `05` · [Boletim Bug](https://github.com/nelsonlima1989/boletim-bug)
 
-📧 **E-mail:**  
-**nelson.lima1989@hotmail.com**
+![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-0E7490?style=flat-square)
 
-💼 **LinkedIn:**  
-**www.linkedin.com/in/nelsonlima1989**
+Additional software development portfolio project. Explore the repository for implementation details.
 
-💻 **GitHub:**  
-**github.com/nelsonlima1989**
+**Technical highlights:** Repository details
+
+[Explore repository →](https://github.com/nelsonlima1989/boletim-bug)
 
 ---
 
-⭐ Sempre em busca de novos desafios e oportunidades para construir soluções escaláveis, aprender novas tecnologias e evoluir continuamente como desenvolvedor.
+## 04 / Software engineering
+
+- **Architecture:** layered architecture, separation of concerns and object-oriented programming.
+- **Code quality:** Clean Code, SOLID principles and maintainability.
+- **Testing:** unit tests, automated tests and code coverage with Spock, JaCoCo and Vitest.
+- **API development:** REST endpoints, validation, persistence and integrations.
+- **Development workflow:** Git, feature branches, issues, specifications and acceptance criteria.
+- **AI-assisted development:** MCP, reusable Skills, browser automation and specification-driven workflows.
+
+## 05 / AI & automation
+
+```text
+Specification → AI-assisted implementation → Automated tests → Review
+                         │
+                         ├── MCP tools
+                         ├── Reusable Skills
+                         └── Browser automation
+```
+
+I explore practical applications of AI in software engineering, using structured specifications, reusable agent capabilities and automation to support development workflows.
+
+## 06 / Currently learning
+
+- Angular and modern frontend architecture.
+- Java, Spring and Groovy/Grails backend development.
+- AI agents and automated software engineering workflows.
+
+## GitHub activity
+
+<div align="center">
+
+[View my live contribution history on GitHub](https://github.com/nelsonlima1989#year-list-container)
+
+</div>
+
+## 07 / Let's connect
+
+I'm interested in opportunities where I can contribute to software development, learn from experienced teams and combine my infrastructure background with software engineering.
+
+[GitHub profile](https://github.com/nelsonlima1989) · [Explore my repositories](https://github.com/nelsonlima1989?tab=repositories)
+
+<details>
+<summary>Sobre mim em português 🇧🇷</summary>
+
+Sou desenvolvedor de software com mais de um ano de experiência em desenvolvimento, incluindo estágio Full Stack, e mais de 10 anos de atuação em TI, infraestrutura, redes e telecomunicações. Curso Análise e Desenvolvimento de Sistemas e tenho interesse em desenvolvimento backend e full stack, APIs REST, testes automatizados, arquitetura de software e inteligência artificial aplicada à engenharia de software. Estou aberto a oportunidades de desenvolvimento júnior e estágio.
+
+</details>
+
+---
+
+<div align="center">
+
+`BUILD · TEST · AUTOMATE · IMPROVE`
+
+</div>
